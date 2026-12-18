@@ -216,6 +216,13 @@ return static function (RectorConfig $rectorConfig): void {
         ]
     );
 
+    $rectorConfig->ruleWithConfiguration(
+        RenameClassRector::class,
+        [
+            'Ibexa\Bundle\Messenger\Stamp\DeduplicateStamp' => 'Ibexa\Contracts\Messenger\Stamp\DeduplicateStamp',
+        ]
+    );
+
     $rectorConfig->ruleWithConfiguration(PropertyToGetterRector::class, [
         'Ibexa\Contracts\Core\Repository\Values\ContentType\ContentType' => [
             'isContainer' => 'isContainer',
@@ -237,17 +244,17 @@ return static function (RectorConfig $rectorConfig): void {
     $rectorConfig->ruleWithConfiguration(
         ConstToEnumValueRector::class,
         [
-                'Ibexa\Contracts\Core\Repository\Values\Content\Relation' => [
-                    'enumClass' => 'Ibexa\Contracts\Core\Repository\Values\Content\RelationType',
-                    'constants' => [
-                        'COMMON' => 'COMMON',
-                        'EMBED' => 'EMBED',
-                        'LINK' => 'LINK',
-                        'FIELD' => 'FIELD',
-                        'ASSET' => 'ASSET',
-                    ],
+            'Ibexa\Contracts\Core\Repository\Values\Content\Relation' => [
+                'enumClass' => 'Ibexa\Contracts\Core\Repository\Values\Content\RelationType',
+                'constants' => [
+                    'COMMON' => 'COMMON',
+                    'EMBED' => 'EMBED',
+                    'LINK' => 'LINK',
+                    'FIELD' => 'FIELD',
+                    'ASSET' => 'ASSET',
                 ],
-            ]
+            ],
+        ]
     );
 
     $rectorConfig->ruleWithConfiguration(

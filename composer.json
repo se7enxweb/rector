@@ -9,12 +9,12 @@
     "require": {
         "php": ">=8.3",
         "rector/rector": "^2.0",
-        "symfony/console": "^7.3",
-        "symfony/finder": "^7.3",
-        "symfony/filesystem": "^7.3"
+        "symfony/console": "^7.4",
+        "symfony/finder": "^7.4",
+        "symfony/filesystem": "^7.4"
     },
     "require-dev": {
-        "ibexa/code-style": "~2.0.0",
+        "ibexa/code-style": "~2.3.1",
         "nikic/php-parser": "^4.18",
         "phpstan/phpstan": "^2.0",
         "phpstan/phpstan-phpunit": "^2.0",
@@ -23,7 +23,8 @@
         "qossmic/deptrac-shim": "^0.24.0 || ^1.0.2"
     },
     "conflict": {
-        "rector/rector": "2.2.6"
+        "rector/rector": "2.2.6 || >=2.6.2",
+        "phpstan/phpstan": ">=2.3.4"
     },
     "autoload": {
         "psr-4": {
