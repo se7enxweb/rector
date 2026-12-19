@@ -12,6 +12,7 @@
         "se7enxweb/synergy": "~7.4.28"
     },
     "require-dev": {
+        "monolog/monolog": "^3.0",
         "nikic/php-parser": "^4.18",
         "phpstan/phpstan": "^2.0",
         "phpstan/phpstan-phpunit": "^2.0",
