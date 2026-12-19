@@ -69,5 +69,7 @@
     },
     "replace": {
         "ibexa/rector": "self.version"
-    }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
 }
