@@ -60,11 +60,6 @@
         "phpstan": "Run static code analysis",
         "deptrac": "Run Deptrac architecture testing"
     },
-    "extra": {
-        "branch-alias": {
-            "dev-main": "6.0.x-dev"
-        }
-    },
     "config": {
         "sort-packages": true,
         "allow-plugins": false
