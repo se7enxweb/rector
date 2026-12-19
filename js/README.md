@@ -8,16 +8,16 @@ The JavaScript Transform module is a command-line tool you can use to automatica
 
 To install the dependencies, execute the following command:
 ``` bash
-yarn --cwd ./vendor/ibexa/rector/js install
+yarn --cwd ./vendor/se7enxweb/rector/js install
 ```
-`--cwd` argument must point to the directory where the transform module is installed, by default `./vendor/ibexa/rector/js`.
+`--cwd` argument must point to the directory where the transform module is installed, by default `./vendor/se7enxweb/rector/js`.
 
 # Running transformations
 
 ``` bash
-yarn --cwd ./vendor/ibexa/rector/js transform
+yarn --cwd ./vendor/se7enxweb/rector/js transform
 ```
-`--cwd` argument must point to the directory where the transform module is installed, by default `./vendor/ibexa/rector/js`.
+`--cwd` argument must point to the directory where the transform module is installed, by default `./vendor/se7enxweb/rector/js`.
 
 ## Configuration
 
