@@ -1,5 +1,5 @@
 {
-    "name": "ibexa/rector",
+    "name": "se7enxweb/rector",
     "description": "Ibexa Rector refactoring tool rule sets",
     "license": "(GPL-2.0-only or proprietary)",
     "type": "library",
@@ -10,8 +10,8 @@
         "php": ">=8.5",
         "rector/rector": "^2.0",
         "symfony/console": "^8.1",
-        "symfony/finder": "^8.1",
-        "symfony/filesystem": "^8.1"
+        "symfony/filesystem": "^8.1",
+        "symfony/finder": "^8.1"
     },
     "require-dev": {
         "ibexa/code-style": "~2.3.1",
@@ -68,5 +68,8 @@
     "config": {
         "sort-packages": true,
         "allow-plugins": false
+    },
+    "replace": {
+        "ibexa/rector": "self.version"
     }
 }
